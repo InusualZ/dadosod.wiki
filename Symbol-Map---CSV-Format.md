@@ -1,5 +1,12 @@
 
 ## Format
+
+`Delimiter` - ','
+`Quote Char` - '"'
+`Escape Char` - '\'
+`New Line` - '\n' 
+
+## Header
 - `SectionAddress` - Section's relative address of the symbol (Optional;Unused)
 - `Size` - Symbol's size
 - `Alignment` - Symbol's alignment
